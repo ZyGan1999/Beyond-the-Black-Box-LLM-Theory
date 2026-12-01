@@ -14,7 +14,7 @@ Despite the monumental engineering successes of Large Language Models (LLMs), th
 
 1. **Lifecycle-Based Literature Index:** A structured collection of **509** foundational and frontier works organized across the six stages of the LLM lifecycle: **Data Preparation**, **Model Preparation**, **Training**, **Alignment**, **Inference**, and **Evaluation**, together with **Cross-Stage Synthesis**.
 2. **Structured Evidence Tables (`[T1]`–`[T4]`):** Claim-level comparison tables pairing representative findings with their unified mathematical notation, assumptions, regimes of validity, known limitations, and evidence categories (see [`tables/evidence-tables.md`](tables/evidence-tables.md)).
-3. **Reproducible Bibliographic Resources:** The complete BibTeX database ([`bibliography/reference.bib`](bibliography/reference.bib)) and corpus-statistics script ([`scripts/corpus_stats.py`](scripts/corpus_stats.py)) corresponding to Section 2 of the paper.
+3. **Reproducible Bibliographic Resources:** The complete BibTeX database ([`bibliography/reference.bib`](bibliography/reference.bib)) and corpus-statistics script ([`scripts/corpus_stats.py`](scripts/corpus_stats.py)).
 
 ### Evidence Categories (Section 2.2)
 
@@ -803,14 +803,9 @@ Beyond-the-Black-Box-LLM-Theory/
 ├── bibliography/
 │   └── reference.bib             # Complete BibTeX records for all 509 cited works
 └── scripts/
-    └── corpus_stats.py           # Reproducible script computing corpus statistics (Section 2.1)
+    └── corpus_stats.py           # script for computing corpus statistics 
 ```
 
-To reproduce the bibliographic statistics reported in Section 2.1 of the survey:
-
-```bash
-python3 scripts/corpus_stats.py
-```
 
 ### Contributing
 
